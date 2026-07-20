@@ -21,7 +21,7 @@ Whether managing daily nursing shifts or tracking travel reimbursements across c
 ## Author
 * **Name**: sarve043swaray
 * **Email**: sarve043swaray@outlook.com
-* **Website**: [Maxim Healthcare Time Clock](https://maximhealthcare.com)
+* **Website**: [Maxim Healthcare Time Clock](https://www.maximtimeclock.online)
 * **Bio**: Sarve is a distinguished Principal Software Architect and healthcare technology lead with over 12 years of experience crafting enterprise medical systems. Mastering full-stack JavaScript, distributed backend architecture, and compliant health-tech solutions, Sarve is widely recognized for a passion for mentorship, open-source development, and building intuitive tools that empower clinical professionals worldwide.
 
 ## Getting Started
